@@ -1,0 +1,11 @@
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #090d16;
+  color: #f8fafc;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
